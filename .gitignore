@@ -1,0 +1,52 @@
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.py[cod]
+*$py.class
+
+# Data and models
+data/agriculture/
+data/navi_line_dataset/
+pretrained_models/
+output/
+log/
+
+# Keep list files
+!data/list/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# Draw.io
+*.drawio
+
+# Keep configs and documentation
+!configs/
+!README.md
+!LICENSE
